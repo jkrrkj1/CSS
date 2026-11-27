@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project2</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav {
+            width: 100%;
+            min-height: 5rem;
+            background-color: green;
+            position: sticky;
+            top: 0;
+            z-index: -1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.75rem clamp(1rem, 4vw, 3rem);
+        }
+
+        .im {
+            display: block;
+            flex: 0 0 auto;
+            width: 4rem;
+            height: 4rem;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nav_list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.25rem 0.75rem;
+            list-style: none;
+        }
+
+        .nav_list li {
+            display: block;
+            padding: 0.6rem;
+            color: white;
+            font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+            white-space: nowrap;
+        }
+
+        .body {
+            background-color: green;
+            height: 200vh;
+            z-index: 1;
+        }
+
+        @media (max-width: 600px) {
+            .nav {
+                flex-direction: column;
+                justify-content: center;
+                gap: 0.25rem;
+            }
+
+            .nav_list {
+                justify-content: center;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+       <header class="nav">
+            <img src="../Project2/ProfileNew2nd.png" alt="Profile picture" class="im">
+            <nav aria-label="Primary navigation">
+                <ul class="nav_list">
+                    <li>Home</li>
+                    <li>Courses</li>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                    <li>Description</li>
+                </ul>
+            </nav>
+       </header>
+       <main class="body">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore et voluptatum aspernatur debitis? Nisi vitae illum cum? Unde quis inventore tenetur aut laudantium? Assumenda delectus esse sed error quam. Aliquam delectus exercitationem esse sed voluptas praesentium earum hic, ducimus eaque laboriosam molestiae ipsa quis repudiandae similique fugit omnis voluptatem officia.
+
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed nam doloribus, labore vero amet neque sint eligendi eveniet deserunt dolore distinctio illum esse sequi accusantium dolores rerum nulla aliquam natus facilis perferendis error deleniti architecto quam alias. Consequatur odit esse cumque obcaecati ea quidem dolores cum dolor dignissimos? Magnam recusandae consequatur a, incidunt reiciendis quis nulla dicta tenetur. Molestiae quasi sed eum animi ea accusamus, velit sint autem vitae ad ex veniam quam debitis similique ut! Numquam suscipit, incidunt deleniti exercitationem quia facere, commodi esse maxime saepe maiores eum dolore iste nemo, quam natus? Maiores dolore libero soluta doloremque reiciendis.
+            </p>
+       </main>
+</body>
+</html>
