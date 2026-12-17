@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project1</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            background-color: whitesmoke;
+        }
+        img{
+            padding:20px;
+            width:200px;
+            animation: shield 5s linear  infinite;
+        }
+        @keyframes shield {
+            0%{
+                transform: rotate(0deg);
+                width: 200px;
+                height:200px;
+            }
+            50%{
+                transform: rotate(180deg);
+                width: 500px;
+                height:500px;
+            }
+            100%{
+                transform: rotate(360deg);
+                width: 800px;
+                height:800px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="m">
+        <div class="box">
+            <img src="shield.jpeg" alt="Captain America">
+        </div>
+    </main>
+</body>
+</html>
