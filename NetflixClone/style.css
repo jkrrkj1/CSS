@@ -1,0 +1,94 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+}
+.bg{
+    background-image: url('assets/bg.jpg');
+    width: 100vw;
+    height: 100vh;
+}
+.box1{
+    background-color: black;
+    opacity:0.8;
+    width: 100vw;
+    height: 100vh;
+}
+body{
+    height:500vh;
+    background-color: black;
+}
+nav{
+    margin: auto;
+    max-width: 90vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    width: 250px;
+}
+.btn{
+    background-color: red;
+    border:none;
+    padding:5px 10px;
+    font-size: 20px;
+    color: white;
+    border-radius: 10%;
+    margin:10px;
+
+}
+.lang{
+    font-size: 18px;
+    padding: 8px 10px;
+    border: 2px solid white;
+    background: none;
+    border-radius: 6px;
+    color: white;
+
+}
+
+.content{
+    margin:138px 186px;
+}
+.s{
+    color: white;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-weight: 600;
+    font-style: normal;
+    margin:17px 50px;
+}
+.s1{
+    font-size: 64px;
+}
+.s2{
+    font-size: 64px;
+}
+.s3{
+    font-size: 23px;
+}
+.s4{
+    font-size:19px;
+    margin-top:60px;
+    color:grey;
+    margin-bottom: 20px;
+}
+.box2{
+    display: flex;
+}
+.box2 input{
+    background: none;
+    border:3px solid gray;
+    border-radius: 7px;
+    font-size:30px;
+    padding: 18px ;
+    margin:10px 50px;
+    padding-right:168px;
+}
+.btn2{
+    font-size:28px;
+    padding:18px 27px;
+    margin-left: -42px;
+}
